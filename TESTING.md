@@ -36,8 +36,8 @@ bash tests/e2e/test_cs440_f26_calendar_dates.sh
   `Thu 11/5`, `Tue 11/10`, `Thu 11/12`, `Tue 11/17`, `Thu 11/19`, `Tue 11/24`,
   `Tue 12/1`, `Thu 12/3`
 - `11/26` (Thanksgiving) does **not** appear in the rendered page
-- The Finals-week card renders an empty `day-card__date` span (`date=""`)
-- `calendar.md` source contains exactly 20 `date="Day M/D"` attributes and
+- The final-report deadline card (`Tue 12/8`, finals week) is rendered
+- `calendar.md` source contains exactly 20 Tue/Thu `date="Day M/D"` meeting attributes in weeks 1-10 and
   zero bare-weekday `date="Tue"`/`date="Thu"` attributes
 
 **Fall 2026 Northwestern academic calendar (Registrar-verified):**

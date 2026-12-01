@@ -26,8 +26,8 @@
 #   2. Inspect public/course/cs440-f26/calendar/index.html for each of the 20
 #      class-meeting dates inside day-card__date spans.
 #   3. Verify Thanksgiving (11/26) does NOT appear.
-#   4. Verify the finals card has an empty day-card__date span.
-#   5. Validate calendar.md source: exactly 20 day shortcodes carry "Day M/D" dates.
+#   4. Verify the Tue 12/8 (finals week) final-report deadline card is rendered.
+#   5. Validate calendar.md source: exactly 20 Tue/Thu meeting shortcodes carry "Day M/D" dates.
 #
 # PASS CRITERIA
 #   All 25 assertions green → exit 0.
@@ -136,19 +136,18 @@ else
 fi
 
 # ============================================================================
-# SECTION 3 — Finals-week card retains its empty day-card__date span
+# SECTION 3 — Final-report deadline card (Tue 12/8, finals week) is rendered
 #
-# The {{< week n="Finals" >}} block has {{< day date="" ... >}}.
-# After the implementation, only weeks 1-10 date= values are touched; the
-# finals card MUST keep date="" → rendered as an empty <span class="day-card__date">.
+# The final report is due Tue 12/8 in finals week; it is a deadline card in
+# the Finals block, not a class meeting, so it is excluded from Section 4.
 # ============================================================================
 echo ""
-echo "=== [3] Finals card has empty day-card__date span ==="
+echo "=== [3] Final-report deadline card (Tue 12/8) present ==="
 
-if grep -qE 'class="day-card__date">[[:space:]]*</span>' "$CALENDAR_HTML"; then
-  ok "Finals card has empty day-card__date span"
+if grep -qF "Tue 12/8" "$CALENDAR_HTML"; then
+  ok "Final-report deadline card (Tue 12/8) present"
 else
-  fail "Finals card empty day-card__date span NOT found — date=\"\" may have been altered"
+  fail "Final-report deadline card (Tue 12/8) NOT found in rendered HTML"
 fi
 
 # ============================================================================
@@ -167,7 +166,8 @@ else
   # Pattern: date="<word> <digit>/<digit(s)>"  (e.g.  date="Tue 9/29")
   # grep -c exits 1 when there are zero matches; "|| true" prevents that from
   # being treated as a pipeline failure under set -o pipefail.
-  ACTUAL_COUNT=$(grep -cE 'date="[A-Za-z]+ [0-9]{1,2}/[0-9]{1,2}"' "$CALENDAR_MD" || true)
+  # Count only weeks 1-10 (stop at the Finals block, which holds a deadline card).
+  ACTUAL_COUNT=$(awk '/week n="Finals"/{exit} /date="(Tue|Thu) [0-9]{1,2}\/[0-9]{1,2}"/{c++} END{print c+0}' "$CALENDAR_MD")
   if [[ "$ACTUAL_COUNT" -eq 20 ]]; then
     ok "calendar.md has exactly 20 date= attributes in Day M/D format (got $ACTUAL_COUNT)"
   else

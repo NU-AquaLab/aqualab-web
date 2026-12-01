@@ -297,7 +297,7 @@ H. Ikram, R. Habib, M. Ali, Z. A. Uzmi — NINeS 2026
 
 {{< /day >}}
 
-{{< day date="Tue 11/24" topic="BGP security & routing integrity" note="The background paper asks how secure BGP security proposals are; this paper proposes bypassing the BGP control plane entirely for hijack detection using in-band telemetry. Note the Rexford co-authorship across both papers — 16 years of progress on the same problem." due="Final report (including critique section)" >}}
+{{< day date="Tue 11/24" topic="BGP security & routing integrity" note="The background paper asks how secure BGP security proposals are; this paper proposes bypassing the BGP control plane entirely for hijack detection using in-band telemetry. Note the Rexford co-authorship across both papers — 16 years of progress on the same problem." >}}
 
 **Background**
 [How Secure Are Secure Interdomain Routing Protocols?,](https://dl.acm.org/doi/10.1145/1851182.1851195)
@@ -339,7 +339,7 @@ All teams present (15 min + Q&A).
 
 {{< week n="Finals" >}}
 
-{{< day date="" topic="Reproduction project presentations (date TBD)" >}}
+{{< day date="Tue 12/8" topic="Final report & artifacts due (11:59 PM)" due="Final report (incl. critique section) + artifacts" >}}
 {{< /day >}}
 
 {{< /week >}}

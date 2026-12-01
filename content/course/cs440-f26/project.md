@@ -37,7 +37,7 @@ A reproduction that succeeds but reveals underspecified conditions is just as va
 | Paper selection + project proposal | Week 3 Tue |
 | In-class proposal pitch (5 min) | Week 3 Tue |
 | Midpoint report | Week 6 Tue |
-| Final report (incl. critique section) | Week 9 Thu |
-| Project presentations | Finals Week |
+| Project presentations | Week 10 Thu (12/3, in class) |
+| Final report & artifacts (incl. critique section) | Finals Week Tue (12/8, 11:59 PM) |
 
 **Format:** 6 pages max, HotNets format, appendices allowed.
