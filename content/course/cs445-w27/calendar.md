@@ -37,11 +37,35 @@ Required readings are tagged as {{< reading_tag "background" >}}, {{< reading_ta
 
 This schedule may change slightly as the quarter proceeds. When a meeting has two readings, the first generally introduces the instrument, dataset, or research question, and the second offers a comparison or a reason to revisit the assumptions of the first. Each card's note says what the meeting adds to the course; the **Discussion** line is the question we will work through in class.
 
+### Recurring deadlines
+
+- **Question/Review readings:** short Canvas answer due 11:59 PM the night before class (presenters and assigned reviewers of that paper are exempt).
+- **Reviews (assigned reviewers):** due on HotCRP 11:59 PM two days before the paper is discussed (Sunday for Tuesday papers, Tuesday for Thursday papers).
+- **Presenter slides:** posted to Canvas by 9 AM on the day of class.
+
+### Deadlines and events
+
+- **Thu 1/7:** HotCRP preferences
+- **Mon 1/11:** Review/presentation assignments posted
+- **Fri 1/22:** Teams formed, paper chosen
+- **Sun 1/31:** Warm-up report + slide
+- **Tue 2/2:** Warm-up discussion; student presentations begin
+- **Wed 2/3:** Reproducibility proposal
+- **Wed 2/10:** Midterm slides
+- **Thu 2/11:** Midterm project presentations
+- **Week of 2/22:** Check-in with staff
+- **Fri 3/5:** Team status update
+- **Sun 3/7:** Reviews final
+- **Mon 3/8 – Wed 3/10:** Online PC discussion
+- **Thu 3/11:** WINE 2027 PC meeting
+- **3/15 – 3/20:** Final project presentations (date TBD)
+- **Fri 3/19:** Final report
+
 ---
 
 {{< week n="1" >}}
 
-{{< day date="Tue 1/5" topic="Introduction to Internet-scale experimentation" note="Sets up the two habits the course builds on: reading research efficiently and critically, and treating every measurement as the output of an instrument whose behavior you must understand." >}}
+{{< day date="Tue 1/5" topic="Introduction to Internet-scale experimentation" due="HotCRP accounts created (invite by email)" note="Sets up the two habits the course builds on: reading research efficiently and critically, and treating every measurement as the output of an instrument whose behavior you must understand." >}}
 
 {{< reading_tag "Background" >}}
 [How to Read a Paper,](http://ccr.sigcomm.org/online/files/p83-keshavA.pdf)
@@ -56,7 +80,7 @@ V. Paxson, IMC 2004
 
 {{< /day >}}
 
-{{< day date="Thu 1/7" topic="What the Internet looks like in practice" note="Before measuring the Internet you need a model of what is out there. This meeting updates the textbook picture: traffic has concentrated in a few hypergiants, which now place their servers deep inside other operators' networks." >}}
+{{< day date="Thu 1/7" topic="What the Internet looks like in practice" due="HotCRP preferences (11:59 PM)" note="Before measuring the Internet you need a model of what is out there. This meeting updates the textbook picture: traffic has concentrated in a few hypergiants, which now place their servers deep inside other operators' networks." >}}
 
 {{< reading_tag "Background" >}}
 [Internet Inter-Domain Traffic,](https://dl.acm.org/doi/10.1145/1851275.1851194)
@@ -76,7 +100,7 @@ P. Gigis et al., SIGCOMM 2021
 
 {{< week n="2" >}}
 
-{{< day date="Tue 1/12" topic="Measurement tools" note="Every inference inherits the assumptions of its instrument. Using traceroute as the case, learn to name those assumptions and recognize the failure modes that violate them." >}}
+{{< day date="Tue 1/12" topic="Measurement tools" due="Review/presentation assignments posted (Mon 1/11)" note="Every inference inherits the assumptions of its instrument. Using traceroute as the case, learn to name those assumptions and recognize the failure modes that violate them." >}}
 
 {{< reading_tag "Background" >}}
 [Avoiding Traceroute Anomalies with Paris Traceroute,](https://conferences.sigcomm.org/imc/2006/papers/p15-augustin.pdf)
@@ -132,7 +156,7 @@ R. Fontugne et al., IMC 2024
 
 {{< /day >}}
 
-{{< day date="Thu 1/21" topic="Natural and quasi-experiments" note="Randomized experiments are rarely possible at Internet scale. Natural and quasi-experiments are the course's core tool for causal claims: finding a comparison that stands in for the experiment you cannot run, and showing that the variation it relies on is as good as random." >}}
+{{< day date="Thu 1/21" topic="Natural and quasi-experiments" due="Teams formed, paper chosen (Fri 1/22)" note="Randomized experiments are rarely possible at Internet scale. Natural and quasi-experiments are the course's core tool for causal claims: finding a comparison that stands in for the experiment you cannot run, and showing that the variation it relies on is as good as random." >}}
 
 {{< reading_tag "Background" >}}
 [The Internet as Sisyphus: Repeating Measurements, Missing Causes,](https://conferences.sigcomm.org/hotnets/2025/papers/hotnets25-final316.pdf)
@@ -210,7 +234,7 @@ R. Beverly, A. Phokeer, O. Gasser — IMC 2026
 
 {{< /day >}}
 
-{{< day date="Thu 2/4" topic="Measuring network infrastructure" note="Connecting observations to physical infrastructure, and asking what longitudinal data can establish about the effect of a change to that infrastructure." >}}
+{{< day date="Thu 2/4" topic="Measuring network infrastructure" due="Reproducibility proposal, 2 pages, Canvas (Wed 2/3, 11:59 PM)" note="Connecting observations to physical infrastructure, and asking what longitudinal data can establish about the effect of a change to that infrastructure." >}}
 
 {{< reading_tag "Review" >}}
 [Calypso's Voyage: Charting Traceroute Paths Through Submarine Cables,](https://aqualab.cs.northwestern.edu/publication/2026/cwang-imc26/CWang-IMC26.pdf)
@@ -248,7 +272,7 @@ Y. Zhu, L. Zhang, B. Li, Z. Li et al. — IMC 2026
 
 {{< /day >}}
 
-{{< day date="Thu 2/11" topic="Midterm project presentations" note="Each team presents its question, first measurement or pilot result, and the next comparison it needs, while there is still time to fix the design and collect evidence." due="Midterm presentations" >}}
+{{< day date="Thu 2/11" topic="Midterm project presentations" note="Each team presents its question, first measurement or pilot result, and the next comparison it needs, while there is still time to fix the design and collect evidence." due="Midterm slides on Canvas (Wed 2/10, 11:59 PM) | Midterm presentations" >}}
 
 Short presentations + Q&A.
 
@@ -294,7 +318,7 @@ R. Cheng, G. Xie, B. Han — IMC 2026 *(selected methods and results)*
 
 {{< week n="8" >}}
 
-{{< day date="Tue 2/23" topic="How do services fail and fail over?" note="Studying failure means waiting for one, inducing one, or instrumenting the system to catch them. Compare a client-side intervention that approximates a failure with a provider's view of how failures are detected and localized at the edge." >}}
+{{< day date="Tue 2/23" topic="How do services fail and fail over?" due="Project check-in with staff, one per team, required (week of 2/22)" note="Studying failure means waiting for one, inducing one, or instrumenting the system to catch them. Compare a client-side intervention that approximates a failure with a provider's view of how failures are detected and localized at the edge." >}}
 
 {{< reading_tag "Review" >}}
 [Belt and Suspenders: A Study of Resilience in TikTok's Global Video Delivery,](https://aqualab.cs.northwestern.edu/publication/2026/yzhang-conext26/YZhang-CoNEXT26.pdf)
@@ -348,7 +372,7 @@ O. Hohlfeld, Y. Alhamwy, T. Striffler, D. Wagner, M. Wichtlhuber — SIGCOMM CCR
 
 {{< /day >}}
 
-{{< day date="Thu 3/4" topic="Networks in context: measuring digital sovereignty" note="Networks in context: when a policy question drives the measurement, the definitions you choose determine what you count and which conclusions those counts support." >}}
+{{< day date="Thu 3/4" topic="Networks in context: measuring digital sovereignty" due="Team status update on Canvas (Fri 3/5) | WINE 2027 reviews final on HotCRP (Sun 3/7, 11:59 PM)" note="Networks in context: when a policy question drives the measurement, the definitions you choose determine what you count and which conclusions those counts support." >}}
 
 {{< reading_tag "Review" >}}
 [EU Digital Sovereignty in Practice: A Technical Assessment of Digital Infrastructure Dependencies,](https://dl.acm.org/doi/10.1145/3777912.3839811)
@@ -368,7 +392,7 @@ R. Kumar et al., IMC 2024 *(selected sections on hosting and cross-border depend
 
 {{< week n="10" >}}
 
-{{< day date="Tue 3/9" topic="Censorship, privacy, and what we can observe" note="Closes the loop on Week 2: what can an observer still infer when a protocol change removes the signals measurements relied on?" >}}
+{{< day date="Tue 3/9" topic="Censorship, privacy, and what we can observe" due="Online PC discussion on HotCRP (Mon 3/8 – Wed 3/10)" note="Closes the loop on Week 2: what can an observer still infer when a protocol change removes the signals measurements relied on?" >}}
 
 {{< reading_tag "Background" >}}
 [Analysis of Country-wide Internet Outages Caused by Censorship,](https://dl.acm.org/doi/10.1145/2068816.2068818)
@@ -394,7 +418,7 @@ Students debate and decide "accepts" — SIGCOMM-style.
 
 {{< week n="Finals" >}}
 
-{{< day date="" topic="Final project presentations (finals week, 3/15–3/20; date TBD)" >}}
+{{< day date="" topic="Final project presentations (finals week, 3/15–3/20; date TBD)" due="Final report, 6 pages, HotNets format (Fri 3/19, 11:59 PM)" >}}
 
 Reproducibility project talks.
 

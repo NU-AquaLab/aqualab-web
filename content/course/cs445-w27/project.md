@@ -11,6 +11,8 @@ The project component includes two hands-on assignments:
 a **warm-up project** to develop essential skills, and a **reproducibility project** to deepen your understanding through practice.  
 Below is a concise overview. Full details live on Canvas.
 
+Projects are 45% of your grade (warm-up 15%, reproducibility 30%); see [Syllabus → Grading](../#grading).
+
 ---
 
 ## Warm-Up Project
@@ -23,11 +25,13 @@ The warm-up project gives you practical experience with Internet-scale measureme
 
 **In class (Tue 2/2)**: We use your slides to open the discussion of *The Aleph* and *WHEREIS*. A few contrasting cases will be selected, and their authors will defend their inference in about 3 minutes each.
 
+Discussed in class Tue 2/2.
+
 ---
 
 ## Reproducibility Project
 
-For the second assignment, you will work in small teams to **reproduce results from a published research paper**.  
+For the second assignment, you will work in teams of two or more to **reproduce results from a published research paper**.  
 This is designed to help you deeply understand a significant networking paper and its methodology.
 
 You will:
@@ -35,15 +39,24 @@ You will:
 - Identify the specific component you intend to reproduce.  
 - Outline your approach and scope.  
 - **Contact the original authors** (strongly encouraged!).  
-- Meet at least once with course staff for a mid-quarter check-in.
+- Meet once with course staff for a check-in (week of 2/22).
+
+**Timeline**
+- **Fri 1/22**: team formed and paper chosen
+- **Wed 2/3**: 2-page proposal on Canvas (paper, component to reproduce, approach and scope)
+- **Thu 2/11**: midterm presentation (your question, first measurement or pilot result, next comparison)
+- **Week of 2/22**: one required check-in with course staff
+- **Fri 3/5**: one-paragraph status update on Canvas
+- **Finals week (3/15–3/20)**: final presentation
+- **Fri 3/19**: final report
 
 ---
 
 ### Final Deliverables
 
-1. **Presentation**: A short talk summarizing the paper and what you reproduced.  
+1. **Presentation**: A 10-minute talk plus 5 minutes of questions, summarizing the paper and what you reproduced. Post your slides to Canvas by 9 AM on the day of the presentations; all talks run from one laptop.  
 2. **Report**:  
-   - 6 pages max, using the **HotNets format**.  
+   - 6 pages max, using the **HotNets format**, due **Fri 3/19, 11:59 PM**.  
    - Appendices/webpage allowed for additional details.
 
 ---

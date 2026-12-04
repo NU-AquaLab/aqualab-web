@@ -46,7 +46,7 @@ This hybrid introduction and seminar structure offers both foundational insights
 
 The course is structured into two main parts:
 
-1. A five-week introduction to foundational concepts and methods.  
+1. A four-week introduction to foundational concepts and methods.  
 2. A series of in-depth paper discussions and project work.
 
 The project component includes:

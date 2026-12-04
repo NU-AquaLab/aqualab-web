@@ -36,6 +36,8 @@ These are graded for comprehension — short but thoughtful answers are enough.
 - S. Keshav, [*How to Read a Paper*](https://dl.acm.org/doi/10.1145/1273445.1273458), CCR 2007  
 - M. Hanson & D. McNamee, [*Efficient Reading of Papers in Science and Technology*](https://www.cs.columbia.edu/~hgs/netbib/efficientReading.pdf)  
 
+Due 11:59 PM the night before class. Worth 10% together with discussion participation.
+
 ---
 
 ## Writing Reviews — WINE 2027 Mini-Conference
@@ -43,11 +45,11 @@ These are graded for comprehension — short but thoughtful answers are enough.
 The class runs a small program-committee–style process using:
 
 **WINE (We do INternet Experimentation) 2027**
-HotCRP (link TBD)
+[HotCRP](https://northwestern-ise27.hotcrp.com/)
 
 You will:
 
-- Write several **conference-style reviews**  
+- Write about 4–5 **conference-style reviews** (depending on class size); each paper gets three reviews  
 - Evaluate originality, significance, clarity, and methodology  
 - Participate in a **PC meeting** to discuss and “accept/reject” papers  
 - Lead discussion for at least one paper as a reviewer
@@ -59,12 +61,19 @@ Suggested reading for reviewing:
 
 Reviews are expected to look like standard systems/IMC/NSDI/SIGCOMM reviews: a short summary, strengths/weaknesses, and a clear recommendation with justification.
 
+You'll be added to HotCRP at the start of the quarter; log in and enter your preferences by Thu 1/7. Assignments are posted Mon 1/11.
+
+Reviews are due on HotCRP 11:59 PM two days before the paper is discussed. All reviews must be final by Sun 3/7; online discussion runs 3/8–3/10, and the PC meeting is Thu 3/11.
+
+Reviews: 20%; PC meeting participation: 5%.
+
 ---
 
 ## Presenting Papers
 
 Every student will present at least **one paper**.  
 Presentations are typically **15–20 minutes** plus discussion.
+Presentation papers are assigned from your HotCRP preferences (posted Mon 1/11).
 
 A good presentation demonstrates:
 
@@ -79,7 +88,9 @@ A good presentation demonstrates:
 - M. Ernst, *Advice on Giving Talks*  
 - S. Peyton Jones et al., *How to Give a Great Research Talk*  
 
-Slides should be posted to Canvas before class.
+Post slides to Canvas by 9 AM on the day of class.
+
+Presentation: 20%.
 
 ---
 

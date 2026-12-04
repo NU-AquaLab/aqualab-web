@@ -27,8 +27,8 @@ course_tabs:
 
 ##  Quick Links
 
-  - **WINE (We do INternet Experimentation) 2027** — HotCRP link TBD
-  - **Canvas for ISE** — TBD
+  - **WINE (We do INternet Experimentation) 2027** — [HotCRP](https://northwestern-ise27.hotcrp.com/)
+  - **Canvas for ISE** — `TODO(fabian): Canvas URL`
 
 ---
 
@@ -49,7 +49,7 @@ This course satisfies the Systems requirement and the project requirement.
   - Phone: +1 847 491-2745
   - Email: `fabianb@cs. ...`
 
-- **TA:** TBD
+- **TA:** TBD `TODO(fabian): TA name/email`
 
 ### Meeting Time & Location
 
@@ -63,6 +63,27 @@ This course satisfies the Systems requirement and the project requirement.
 - [CS 345 “Distributed Systems”](https://www.mccormick.northwestern.edu/computer-science/academics/courses/descriptions/345.html).
 
 If you have taken similar courses elsewhere, or have not taken any of these but would like to register for this seminar, please contact the instructor.
+
+---
+
+## Course Structure
+
+Weeks 1–4 are lecture-based. From week 5, classes center on student paper presentations and discussion. Throughout the quarter, the class runs **WINE 2027**, a mini-conference where you serve as the program committee. You'll also complete an individual **warm-up project** and a team **reproducibility project**.
+
+---
+
+## Grading {#grading}
+
+Grades are **criterion-referenced**: you are measured against fixed performance levels, not against the rest of the class. On a 100-point scale, 93 and above is an A, 90–92 an A-, 80–89 a B range, 70–79 a C range, and so on. If everyone does excellent work, everyone gets an A.
+
+Final scores are weighted roughly as follows:
+
+- Paper discussion and pre-class questions: **10%**
+- Paper reviews (WINE 2027): **20%**
+- PC meeting participation: **5%**
+- Paper presentation: **20%**
+- Warm-up project: **15%**
+- Reproducibility project: **30%**
 
 ---
 

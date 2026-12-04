@@ -12,7 +12,7 @@
   <summary class="day-card__summary">
     <span class="day-card__date">{{ .Get "date" }}</span>
     <span class="day-card__topic">{{ .Get "topic" }}</span>
-    {{ with .Get "due" }}<span class="day-card__due-badge">{{ . }}</span>{{ end }}
+    {{ with .Get "due" }}{{ range split . " | " }}<span class="day-card__due-badge">{{ . }}</span>{{ end }}{{ end }}
   </summary>
   <div class="day-card__body">
     {{ .Inner | markdownify }}
