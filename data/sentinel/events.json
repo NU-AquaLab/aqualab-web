@@ -1,34 +1,399 @@
 [
   {
-    "cable_name": "R100 North",
-    "event_start": "2026-03-22",
+    "cable_name": "SeaMeWe-5",
+    "event_start": "2026-11-18",
     "event_type": "Cut",
     "cause": null,
     "severity": "Major",
     "status": "Reported",
     "confidence": "High",
-    "fault_description": "Between Evie and Westray, Orkney Islands",
+    "fault_description": "about 11km off the coast near Karachi",
     "affected_countries": [
-      "United Kingdom"
+      "Pakistan"
     ],
     "affected_regions": [
-      "Europe"
+      "Europe-Asia"
     ],
     "sources": [
       {
-        "url": "https://www.ispreview.co.uk/index.php/2026/03/subsea-cable-break-knocks-out-broadband-and-mobile-for-part-of-orkney.html",
-        "title": "Subsea Cable Break Knocks Out Broadband and Mobile for Part of Orkney",
-        "source_name": "ISPreview"
+        "url": "https://techjuice.pk/submarine-cable-fault-may-affect-internet-in-pakistan",
+        "title": "Submarine cable fault may affect internet in Pakistan",
+        "source_name": "TechJuice"
       },
       {
-        "url": "https://www.datacenterdynamics.com/en/news/subsea-cable-linking-orkney-islands-breaks/",
-        "title": "Subsea cable linking Orkney Islands breaks",
+        "url": "https://en.wikipedia.org/wiki/SEA-ME-WE_5",
+        "title": "SEA-ME-WE 5",
+        "source_name": "Wikipedia"
+      }
+    ]
+  },
+  {
+    "cable_name": "West Africa Cable System (WACS)",
+    "event_start": "2026-10-29",
+    "event_type": "Cut",
+    "cause": null,
+    "severity": "Major",
+    "status": "Resolved",
+    "confidence": "High",
+    "fault_description": "segment between DRC and Republic of Congo; recommissioned two days ahead of target",
+    "affected_countries": [
+      "Congo",
+      "DR Congo"
+    ],
+    "affected_regions": [
+      "Africa"
+    ],
+    "sources": [
+      {
+        "url": "https://www.connectingafrica.com/connectivity/wacs-submarine-cable-outage-disrupts-drc-internet-access",
+        "title": "WACS submarine cable outage disrupts DRC Internet access",
+        "source_name": "Connecting Africa"
+      }
+    ],
+    "event_end": "2026-11-16",
+    "repair_duration_days": 18
+  },
+  {
+    "cable_name": "EAC-C2C",
+    "event_start": "2026-10-02",
+    "event_type": "Degradation",
+    "cause": null,
+    "severity": "Major",
+    "status": "Resolved",
+    "confidence": "Low",
+    "fault_description": "Philippines-Singapore segment; PH-HK link also affected; service restored Oct 3-4",
+    "affected_countries": [
+      "Philippines",
+      "Singapore"
+    ],
+    "affected_regions": [
+      "Asia"
+    ],
+    "sources": [
+      {
+        "url": "https://subtelforum.com/philippines-singapore-c2c-link-restored/",
+        "title": "Philippines-Singapore C2C link restored",
+        "source_name": "SubTel Forum"
+      },
+      {
+        "url": "https://newsbytes.ph/2026/10/03/ph-sg-subsea-cable-cut-disrupts-internet-as-telcos-reroute-traffic/",
+        "title": "PH-SG subsea cable cut disrupts Internet as telcos reroute traffic",
+        "source_name": "Newsbytes"
+      }
+    ],
+    "event_end": "2026-10-03",
+    "repair_duration_days": 1
+  },
+  {
+    "cable_name": "Australia-Singapore Cable (ASC)",
+    "event_start": "2026-09-04",
+    "event_type": "Cut",
+    "cause": null,
+    "severity": "Major",
+    "status": "Reported",
+    "confidence": "High",
+    "fault_description": "Indonesian waters between Anyer and Singapore, ~615km from Singapore",
+    "affected_countries": [
+      "Australia",
+      "Singapore",
+      "Indonesia"
+    ],
+    "affected_regions": [
+      "Asia-Pacific"
+    ],
+    "sources": [
+      {
+        "url": "https://www.itnews.com.au/news/vocus-hit-by-australia-singapore-cable-break-628720",
+        "title": "Vocus hit by Australia Singapore Cable break",
+        "source_name": "iTnews"
+      },
+      {
+        "url": "https://www.lightreading.com/cable-technology/asc-cable-break-disrupts-key-australia-singapore-route",
+        "title": "ASC cable break disrupts key Australia-Singapore route",
+        "source_name": "Light Reading"
+      }
+    ]
+  },
+  {
+    "cable_name": "Tata TGN-Intra Asia (TGN-IA)",
+    "event_start": "2026-08-27",
+    "event_type": "Cut",
+    "cause": null,
+    "severity": "Major",
+    "status": "Reported",
+    "confidence": "Low",
+    "fault_description": "fourth Vietnam fault; repair planned early September",
+    "affected_countries": [
+      "Vietnam"
+    ],
+    "affected_regions": [
+      "Asia"
+    ],
+    "sources": [
+      {
+        "url": "https://www.lightreading.com/cable-technology/four-subsea-cable-faults-hit-vietnam-s-internet",
+        "title": "Four subsea cable faults hit Vietnam's Internet",
+        "source_name": "Light Reading"
+      },
+      {
+        "url": "https://e.vnexpress.net/news/tech/vietnam-innovation/4th-undersea-cable-failure-disrupts-vietnam-internet-services-5114439.html",
+        "title": "4th undersea cable failure disrupts Vietnam Internet services",
+        "source_name": "VnExpress"
+      }
+    ]
+  },
+  {
+    "cable_name": "Southeast Asia-Japan Cable 2 (SJC2)",
+    "event_start": "2026-08-25",
+    "event_type": "Cut",
+    "cause": null,
+    "severity": "Major",
+    "status": "Reported",
+    "confidence": "High",
+    "fault_description": "S4 segment near Chung Hom Kok, Hong Kong",
+    "affected_countries": [
+      "Vietnam",
+      "Hong Kong"
+    ],
+    "affected_regions": [
+      "Asia"
+    ],
+    "sources": [
+      {
+        "url": "https://www.lightreading.com/cable-technology/four-subsea-cable-faults-hit-vietnam-s-internet",
+        "title": "Four subsea cable faults hit Vietnam's Internet",
+        "source_name": "Light Reading"
+      },
+      {
+        "url": "https://e.vnexpress.net/news/tech/vietnam-innovation/4th-undersea-cable-failure-disrupts-vietnam-internet-services-5114439.html",
+        "title": "4th undersea cable failure disrupts Vietnam Internet services",
+        "source_name": "VnExpress"
+      }
+    ]
+  },
+  {
+    "cable_name": "Asia Africa Europe-1 (AAE-1)",
+    "event_start": "2026-08-25",
+    "event_type": "Cut",
+    "cause": null,
+    "severity": "Major",
+    "status": "Reported",
+    "confidence": "High",
+    "fault_description": "S1.H2 segment",
+    "affected_countries": [
+      "Vietnam"
+    ],
+    "affected_regions": [
+      "Asia"
+    ],
+    "sources": [
+      {
+        "url": "https://www.lightreading.com/cable-technology/four-subsea-cable-faults-hit-vietnam-s-internet",
+        "title": "Four subsea cable faults hit Vietnam's Internet",
+        "source_name": "Light Reading"
+      },
+      {
+        "url": "https://e.vnexpress.net/news/tech/vietnam-innovation/4th-undersea-cable-failure-disrupts-vietnam-internet-services-5114439.html",
+        "title": "4th undersea cable failure disrupts Vietnam Internet services",
+        "source_name": "VnExpress"
+      }
+    ]
+  },
+  {
+    "cable_name": "Asia-America Gateway (AAG) Cable System",
+    "event_start": "2026-08-25",
+    "event_type": "Cut",
+    "cause": null,
+    "severity": "Major",
+    "status": "Reported",
+    "confidence": "Low",
+    "fault_description": "one of four simultaneous Vietnam faults",
+    "affected_countries": [
+      "Vietnam"
+    ],
+    "affected_regions": [
+      "Asia"
+    ],
+    "sources": [
+      {
+        "url": "https://www.lightreading.com/cable-technology/four-subsea-cable-faults-hit-vietnam-s-internet",
+        "title": "Four subsea cable faults hit Vietnam's Internet",
+        "source_name": "Light Reading"
+      },
+      {
+        "url": "https://e.vnexpress.net/news/tech/vietnam-innovation/4th-undersea-cable-failure-disrupts-vietnam-internet-services-5114439.html",
+        "title": "4th undersea cable failure disrupts Vietnam Internet services",
+        "source_name": "VnExpress"
+      }
+    ]
+  },
+  {
+    "cable_name": "INDIGO-West",
+    "event_start": "2026-08-08",
+    "event_type": "Cut",
+    "cause": "Ship anchor (suspected)",
+    "severity": "Major",
+    "status": "Reported",
+    "confidence": "High",
+    "fault_description": "inside Submarine Cable Protection Zone off Perth",
+    "affected_countries": [
+      "Australia",
+      "Singapore"
+    ],
+    "affected_regions": [
+      "Asia-Pacific"
+    ],
+    "sources": [
+      {
+        "url": "https://www.tomshardware.com/networking/two-undersea-cables-reportedly-damaged-off-the-coast-of-perth-following-suspicious-vessel-activity-company-ceo-says-faults-happened-straight-after-each-other-and-in-close-proximity",
+        "title": "Two undersea cables reportedly damaged off the coast of Perth",
+        "source_name": "Tom's Hardware"
+      }
+    ]
+  },
+  {
+    "cable_name": "INDIGO-Central",
+    "event_start": "2026-08-08",
+    "event_type": "Cut",
+    "cause": "Ship anchor (suspected)",
+    "severity": "Major",
+    "status": "Reported",
+    "confidence": "High",
+    "fault_description": "inside Submarine Cable Protection Zone off Perth",
+    "affected_countries": [
+      "Australia"
+    ],
+    "affected_regions": [
+      "Asia-Pacific"
+    ],
+    "sources": [
+      {
+        "url": "https://www.tomshardware.com/networking/two-undersea-cables-reportedly-damaged-off-the-coast-of-perth-following-suspicious-vessel-activity-company-ceo-says-faults-happened-straight-after-each-other-and-in-close-proximity",
+        "title": "Two undersea cables reportedly damaged off the coast of Perth",
+        "source_name": "Tom's Hardware"
+      }
+    ]
+  },
+  {
+    "cable_name": "Manatua",
+    "event_start": "2026-08-04",
+    "event_type": "Cut",
+    "cause": "Shunt fault",
+    "severity": "Major",
+    "status": "Reported",
+    "confidence": "High",
+    "fault_description": "shunt fault near Repeater 2, ~144km offshore from Samoa",
+    "affected_countries": [
+      "Samoa",
+      "Niue",
+      "Cook Islands"
+    ],
+    "affected_regions": [
+      "Oceania"
+    ],
+    "sources": [
+      {
+        "url": "https://pina.com.fj/2026/08/07/manatua-consortium-mobilises-repair-effort-after-submarine-cable-fault-disrupts-internet-services/",
+        "title": "Manatua consortium mobilises repair effort",
+        "source_name": "PINA"
+      },
+      {
+        "url": "https://www.vodafone.co.ck/post/vodafone-cook-islands-responds-to-manatua-cable-outage",
+        "title": "Vodafone Cook Islands responds to Manatua cable outage",
+        "source_name": "Vodafone Cook Islands"
+      }
+    ]
+  },
+  {
+    "cable_name": "South American Crossing (SAC)",
+    "event_start": "2026-06-24",
+    "event_type": "Cut",
+    "cause": "Earthquake",
+    "severity": "Major",
+    "status": "Resolved",
+    "confidence": "Low",
+    "fault_description": "about 1.8km from La Guaira landing station; ~50% of national capacity lost",
+    "affected_countries": [
+      "Venezuela"
+    ],
+    "affected_regions": [
+      "Americas"
+    ],
+    "sources": [
+      {
+        "url": "https://www.datacenterdynamics.com/en/news/cirion-begins-repairs-on-the-submarine-cable-connecting-venezuela-to-the-caribbean/",
+        "title": "Cirion begins repairs on the submarine cable connecting Venezuela to the Caribbean",
         "source_name": "DCD"
       },
       {
-        "url": "https://www.silicon.co.uk/networks/broadband/broadband-outage-orkney-629175",
-        "title": "Orkney Broadband Outage Declared 'Major Incident'",
-        "source_name": "Silicon UK"
+        "url": "https://www.xatakamovil.com/conectividad/terremotos-venezuela-provocan-rotura-cable-submarino-apaga-50-capacidad-internet-pais",
+        "title": "Los terremotos de Venezuela provocan la rotura de un cable submarino",
+        "source_name": "Xataka Móvil"
+      },
+      {
+        "url": "https://mercado.com.ar/tecnologia/cirion-restablecio-en-29-dias-la-conectividad-internacional-de-venezuela-tras-el-sismo",
+        "title": "Cirion restableció en 29 días la conectividad internacional de Venezuela",
+        "source_name": "Mercado"
+      }
+    ],
+    "event_end": "2026-07-23",
+    "repair_duration_days": 29
+  },
+  {
+    "cable_name": "GCI Aleutian subsea fiber",
+    "event_start": "2026-05-27",
+    "event_type": "Cut",
+    "cause": null,
+    "severity": "Major",
+    "status": "Resolved",
+    "confidence": "High",
+    "fault_description": "offshore near Chignik Bay, Alaska; Aleutian communities on satellite backup",
+    "affected_countries": [
+      "United States"
+    ],
+    "affected_regions": [
+      "North America"
+    ],
+    "sources": [
+      {
+        "url": "https://www.kucb.org/regional/2026-05-27/gci-investigating-possible-subsea-fiber-damage-after-swath-of-aleutian-communities-lose-service",
+        "title": "GCI investigating possible subsea fiber damage",
+        "source_name": "KUCB"
+      },
+      {
+        "url": "https://www.kucb.org/regional/2026-06-16/crews-finish-gci-fiber-repair-restoring-full-service-in-the-aleutians",
+        "title": "Crews finish GCI fiber repair",
+        "source_name": "KUCB"
+      }
+    ],
+    "event_end": "2026-06-16",
+    "repair_duration_days": 20
+  },
+  {
+    "cable_name": "Taiwan Penghu Kinmen Matsu No.3 (TPKM3)",
+    "event_start": "2026-03-30",
+    "event_type": "Cut",
+    "cause": "Chinese salvage barge (Hai Hong Gong 66)",
+    "severity": "Major",
+    "status": "Reported",
+    "confidence": "High",
+    "fault_description": "Beigan-Dongyin segment, 2.64km off Dongyin",
+    "affected_countries": [
+      "Taiwan"
+    ],
+    "affected_regions": [
+      "Asia"
+    ],
+    "sources": [
+      {
+        "url": "https://focustaiwan.tw/society/202604010018",
+        "title": "Taiwan probes suspected damage to Matsu subsea cable by Chinese vessel",
+        "source_name": "Focus Taiwan"
+      },
+      {
+        "url": "https://www.taipeitimes.com/News/taiwan/archives/2026/04/02/2003854889",
+        "title": "Chinese vessel suspected of damaging undersea cables",
+        "source_name": "Taipei Times"
       }
     ]
   },
@@ -54,6 +419,47 @@
         "source_name": "Focus Taiwan"
       }
     ]
+  },
+  {
+    "cable_name": "R100 North",
+    "event_start": "2026-03-16",
+    "event_type": "Cut",
+    "cause": null,
+    "severity": "Major",
+    "status": "Resolved",
+    "confidence": "High",
+    "fault_description": "Between Evie and Westray, Orkney Islands",
+    "affected_countries": [
+      "United Kingdom"
+    ],
+    "affected_regions": [
+      "Europe"
+    ],
+    "sources": [
+      {
+        "url": "https://www.ispreview.co.uk/index.php/2026/03/subsea-cable-break-knocks-out-broadband-and-mobile-for-part-of-orkney.html",
+        "title": "Subsea Cable Break Knocks Out Broadband and Mobile for Part of Orkney",
+        "source_name": "ISPreview"
+      },
+      {
+        "url": "https://www.datacenterdynamics.com/en/news/subsea-cable-linking-orkney-islands-breaks/",
+        "title": "Subsea cable linking Orkney Islands breaks",
+        "source_name": "DCD"
+      },
+      {
+        "url": "https://www.silicon.co.uk/networks/broadband/broadband-outage-orkney-629175",
+        "title": "Orkney Broadband Outage Declared 'Major Incident'",
+        "source_name": "Silicon UK"
+      },
+      {
+        "url": "https://www.ispreview.co.uk/index.php/2026/04/bt-expect-to-fix-subsea-fibre-optic-cable-break-on-orkney-by-tomorrow.html",
+        "title": "BT Expect to Fix Subsea Fibre Optic Cable Break on Orkney by Tomorrow",
+        "source_name": "ISPreview",
+        "language": "en"
+      }
+    ],
+    "event_end": "2026-04-18",
+    "repair_duration_days": 33
   },
   {
     "cable_name": "Asia Pacific Gateway (APG)",
@@ -206,7 +612,7 @@
     "fault_description": "1H between Pointe Noire (CG) and Muanda (DRC)",
     "affected_countries": [
       "Congo",
-      "DRC"
+      "DR Congo"
     ],
     "affected_regions": [
       "Africa"
@@ -216,6 +622,12 @@
         "url": "https://subtelforum.com/wacs-cable-undergoes-repairs-off-african-coast/",
         "title": "WACS Cable Undergoes Repairs Off African Coast",
         "source_name": "SubTel Forum"
+      },
+      {
+        "url": "https://www.connectingafrica.com/connectivity/congo-wants-to-connect-to-new-cable-amidst-wacs-failures",
+        "title": "Congo wants to connect to new cable amidst WACS failures",
+        "source_name": "Connecting Africa",
+        "language": "en"
       }
     ]
   },
@@ -235,6 +647,130 @@
       "Asia"
     ],
     "sources": []
+  },
+  {
+    "cable_name": "Sventoji-Liepaja cable",
+    "event_start": "2026-01-02",
+    "event_type": "Cut",
+    "cause": "External influence",
+    "severity": "Major",
+    "status": "Reported",
+    "confidence": "High",
+    "fault_description": "Baltic Sea near Liepaja; no customer impact",
+    "affected_countries": [
+      "Lithuania",
+      "Latvia"
+    ],
+    "affected_regions": [
+      "Europe"
+    ],
+    "sources": [
+      {
+        "url": "https://www.lrt.lt/en/news-in-english/19/2797059/undersea-cable-between-lithuania-and-latvia-damaged-near-liepaja",
+        "title": "Undersea cable between Lithuania and Latvia damaged near Liepaja",
+        "source_name": "LRT"
+      },
+      {
+        "url": "https://maritime-executive.com/article/latvia-investigates-new-cable-damage-incident-in-the-baltic",
+        "title": "Latvia investigates new cable damage incident in the Baltic",
+        "source_name": "Maritime Executive"
+      }
+    ]
+  },
+  {
+    "cable_name": "West Africa Cable System (WACS)",
+    "event_start": "2026-01-01",
+    "event_type": "Cut",
+    "cause": null,
+    "severity": "Major",
+    "status": "Reported",
+    "confidence": "High",
+    "fault_description": "international incident on WACS affecting Congo Telecom",
+    "affected_countries": [
+      "Congo"
+    ],
+    "affected_regions": [
+      "Africa"
+    ],
+    "sources": [
+      {
+        "url": "https://blog.cloudflare.com/q1-2026-internet-disruption-summary/",
+        "title": "Shutdowns, power outages, and conflict: a review of Q1 2026 Internet disruptions",
+        "source_name": "Cloudflare"
+      }
+    ]
+  },
+  {
+    "cable_name": "Elisa Finland-Estonia cable",
+    "event_start": "2025-12-31",
+    "event_type": "Cut",
+    "cause": "Ship anchor (Fitburg)",
+    "severity": "Major",
+    "status": "Reported",
+    "confidence": "High",
+    "fault_description": "Gulf of Finland, Estonian EEZ; anchor dragged tens of km",
+    "affected_countries": [
+      "Finland",
+      "Estonia"
+    ],
+    "affected_regions": [
+      "Europe"
+    ],
+    "sources": [
+      {
+        "url": "https://gcaptain.com/finland-says-ship-dragged-anchor-for-tens-of-kilometers-before-baltic-sea-cable-break/",
+        "title": "Finland Says Ship Dragged Anchor for 'Tens of Kilometers' Before Baltic Sea Cable Break",
+        "source_name": "gCaptain"
+      }
+    ]
+  },
+  {
+    "cable_name": "Arelion Sweden-Estonia cable",
+    "event_start": "2025-12-31",
+    "event_type": "Cut",
+    "cause": "Ship anchor (suspected)",
+    "severity": "Major",
+    "status": "Reported",
+    "confidence": "Low",
+    "fault_description": "Baltic Sea; likely same vessel as Elisa cable damage",
+    "affected_countries": [
+      "Sweden",
+      "Estonia"
+    ],
+    "affected_regions": [
+      "Europe"
+    ],
+    "sources": [
+      {
+        "url": "https://gcaptain.com/finland-says-ship-dragged-anchor-for-tens-of-kilometers-before-baltic-sea-cable-break/",
+        "title": "Finland Says Ship Dragged Anchor for 'Tens of Kilometers' Before Baltic Sea Cable Break",
+        "source_name": "gCaptain"
+      }
+    ]
+  },
+  {
+    "cable_name": "Arelion Estonia-Finland cable",
+    "event_start": "2025-12-31",
+    "event_type": "Cut",
+    "cause": "Ship anchor (suspected)",
+    "severity": "Major",
+    "status": "Reported",
+    "confidence": "Low",
+    "fault_description": "Gulf of Finland; likely same vessel as Elisa cable damage",
+    "affected_countries": [
+      "Estonia",
+      "Finland"
+    ],
+    "affected_regions": [
+      "Europe"
+    ],
+    "sources": [
+      {
+        "url": "https://gcaptain.com/finland-says-ship-dragged-anchor-for-tens-of-kilometers-before-baltic-sea-cable-break/",
+        "title": "Finland Says Ship Dragged Anchor for 'Tens of Kilometers' Before Baltic Sea Cable Break",
+        "source_name": "gCaptain"
+      }
+    ]
   },
   {
     "cable_name": "FLAG North Asia Loop/REACH North Asia Loop",
@@ -487,6 +1023,54 @@
       "Asia"
     ],
     "sources": []
+  },
+  {
+    "cable_name": "West Africa Cable System (WACS)",
+    "event_start": "2025-10-23",
+    "event_type": "Degradation",
+    "cause": "Landing station equipment fault",
+    "severity": "Major",
+    "status": "Resolved",
+    "confidence": "High",
+    "fault_description": "WACS cable equipment at Batoke (Limbe) landing station",
+    "affected_countries": [
+      "Cameroon"
+    ],
+    "affected_regions": [
+      "Africa"
+    ],
+    "sources": [
+      {
+        "url": "https://blog.cloudflare.com/q4-2025-internet-disruption-summary/",
+        "title": "Cable cuts, storms, and DNS: a look at Internet disruptions in Q4 2025",
+        "source_name": "Cloudflare"
+      }
+    ],
+    "event_end": "2025-10-23",
+    "repair_duration_days": 0
+  },
+  {
+    "cable_name": "PEACE Cable",
+    "event_start": "2025-10-20",
+    "event_type": "Cut",
+    "cause": null,
+    "severity": "Major",
+    "status": "Reported",
+    "confidence": "High",
+    "fault_description": "in the Red Sea near Sudan",
+    "affected_countries": [
+      "Pakistan"
+    ],
+    "affected_regions": [
+      "Europe-Asia"
+    ],
+    "sources": [
+      {
+        "url": "https://blog.cloudflare.com/q4-2025-internet-disruption-summary/",
+        "title": "Cable cuts, storms, and DNS: a look at Internet disruptions in Q4 2025",
+        "source_name": "Cloudflare"
+      }
+    ]
   },
   {
     "cable_name": "Taiwan Penghu Kinmen Matsu No.2 (TPKM2)",
@@ -1782,7 +2366,7 @@
     "confidence": "High",
     "fault_description": "off Ivory Coast",
     "affected_countries": [
-      "Ivory Coast",
+      "Côte d'Ivoire",
       "South Africa",
       "Nigeria"
     ],
@@ -1819,7 +2403,7 @@
     "confidence": "High",
     "fault_description": "off Ivory Coast / Congo Canyon",
     "affected_countries": [
-      "Ivory Coast",
+      "Côte d'Ivoire",
       "South Africa"
     ],
     "affected_regions": [
@@ -1852,7 +2436,7 @@
     "affected_countries": [
       "Nigeria",
       "Ghana",
-      "Ivory Coast"
+      "Côte d'Ivoire"
     ],
     "affected_regions": [
       "Africa"
@@ -1887,7 +2471,7 @@
     "confidence": "High",
     "fault_description": "off Ivory Coast",
     "affected_countries": [
-      "Ivory Coast"
+      "Côte d'Ivoire"
     ],
     "affected_regions": [
       "Africa"
@@ -2094,7 +2678,7 @@
     "event_type": "Cut",
     "cause": "External influence (anchor drag by NewNew Polar Bear)",
     "severity": "Major",
-    "status": "Repaired",
+    "status": "Resolved",
     "confidence": "High",
     "fault_description": "Baltic Sea, alongside Balticconnector gas pipeline",
     "affected_countries": [
@@ -2129,7 +2713,7 @@
     "event_type": "Cut",
     "cause": null,
     "severity": "Major",
-    "status": "Repaired",
+    "status": "Resolved",
     "confidence": "High",
     "fault_description": "S1H.1 branch to Hong Kong",
     "affected_countries": [
@@ -2158,7 +2742,7 @@
     "event_type": "Cut",
     "cause": "Anchor",
     "severity": "Major",
-    "status": "Repaired",
+    "status": "Resolved",
     "confidence": "High",
     "fault_description": "Off the coast of Rio de Janeiro",
     "affected_countries": [
@@ -2185,7 +2769,7 @@
     "confidence": "High",
     "fault_description": "Congo Canyon",
     "affected_countries": [
-      "DRC",
+      "DR Congo",
       "Congo"
     ],
     "affected_regions": [
@@ -2216,7 +2800,7 @@
     "confidence": "High",
     "fault_description": "Congo Canyon, between DRC and Cameroon",
     "affected_countries": [
-      "DRC",
+      "DR Congo",
       "Cameroon",
       "South Africa"
     ],
@@ -2253,7 +2837,7 @@
     "confidence": "High",
     "fault_description": "Congo Canyon, between DRC and Cameroon",
     "affected_countries": [
-      "DRC",
+      "DR Congo",
       "South Africa"
     ],
     "affected_regions": [
@@ -2350,7 +2934,7 @@
     "event_type": "Cut",
     "cause": "Wear and age (cable is 23 years old)",
     "severity": "Major",
-    "status": "Repaired",
+    "status": "Resolved",
     "confidence": "High",
     "fault_description": "30km off the coast of Salvador, Bahia, at 1500-2000m depth",
     "affected_countries": [
@@ -2516,7 +3100,7 @@
     "event_type": "Cut",
     "cause": null,
     "severity": "Major",
-    "status": "Repaired",
+    "status": "Resolved",
     "confidence": "High",
     "fault_description": "S6 branch, off Hong Kong landing station",
     "affected_countries": [
@@ -2622,7 +3206,7 @@
     "event_type": "Cut",
     "cause": null,
     "severity": "Major",
-    "status": "Repaired",
+    "status": "Resolved",
     "confidence": "High",
     "fault_description": "S9 segment to Singapore",
     "affected_countries": [
@@ -2671,7 +3255,7 @@
     "event_type": "Cut",
     "cause": "Earthquake (M7.6)",
     "severity": "Major",
-    "status": "Repaired",
+    "status": "Resolved",
     "confidence": "High",
     "fault_description": "17km to 170km outside Madang, Papua New Guinea",
     "affected_countries": [
@@ -2704,7 +3288,7 @@
     "event_type": "Degradation",
     "cause": "Power failure on the cable",
     "severity": "Major",
-    "status": "Repaired",
+    "status": "Resolved",
     "confidence": "High",
     "fault_description": "Off Narsaq, settlements south of Nuuk affected",
     "affected_countries": [
@@ -2732,7 +3316,7 @@
     "event_type": "Cut",
     "cause": null,
     "severity": "Major",
-    "status": "Repaired",
+    "status": "Resolved",
     "confidence": "High",
     "fault_description": "S3 branch, 427km from China",
     "affected_countries": [
@@ -2837,7 +3421,7 @@
     "event_type": "Degradation",
     "cause": "Shunt fault detected in early 2021",
     "severity": "Major",
-    "status": "Repaired",
+    "status": "Resolved",
     "confidence": "High",
     "fault_description": "Between Port Moresby and Sydney, planned repair outage deferred to October 2022",
     "affected_countries": [
@@ -2871,7 +3455,7 @@
     "event_type": "Cut",
     "cause": "Civil works in Melbourne and roadworks in Doctors Rocks",
     "severity": "Major",
-    "status": "Repaired",
+    "status": "Resolved",
     "confidence": "High",
     "fault_description": "Dual cable cuts: auger damage in Frankston Melbourne + roadworks near Devonport",
     "affected_countries": [
@@ -3034,7 +3618,7 @@
     "event_type": "Cut",
     "cause": null,
     "severity": "Major",
-    "status": "Repaired",
+    "status": "Resolved",
     "confidence": "High",
     "fault_description": "125km from Hong Kong CLS",
     "affected_countries": [
@@ -3063,7 +3647,7 @@
     "event_type": "Cut",
     "cause": null,
     "severity": "Major",
-    "status": "Repaired",
+    "status": "Resolved",
     "confidence": "High",
     "fault_description": "S3 segment",
     "affected_countries": [
@@ -3187,7 +3771,7 @@
     "event_type": "Cut",
     "cause": null,
     "severity": "Major",
-    "status": "Repaired",
+    "status": "Resolved",
     "confidence": "High",
     "fault_description": "Between Eemshaven, Netherlands and Endrup, Denmark",
     "affected_countries": [
@@ -3211,7 +3795,7 @@
     "event_type": "Cut",
     "cause": "Ship anchor (MSC Alice)",
     "severity": "Major",
-    "status": "Repaired",
+    "status": "Resolved",
     "confidence": "High",
     "fault_description": "27km offshore Mogadishu, Somalia, 600m depth",
     "affected_countries": [
@@ -3244,7 +3828,7 @@
     "event_type": "Cut",
     "cause": null,
     "severity": "Major",
-    "status": "Repaired",
+    "status": "Resolved",
     "confidence": "High",
     "fault_description": "Off Hong Kong",
     "affected_countries": [
@@ -3273,7 +3857,7 @@
     "event_type": "Cut",
     "cause": null,
     "severity": "Major",
-    "status": "Repaired",
+    "status": "Resolved",
     "confidence": "High",
     "fault_description": "Between Vietnam and Singapore",
     "affected_countries": [
@@ -3331,7 +3915,7 @@
     "confidence": "High",
     "fault_description": "",
     "affected_countries": [
-      "DRC",
+      "DR Congo",
       "South Africa"
     ],
     "affected_regions": [
@@ -3357,7 +3941,7 @@
     "confidence": "High",
     "fault_description": "Congo Canyon, massive submarine mudslide",
     "affected_countries": [
-      "DRC",
+      "DR Congo",
       "South Africa"
     ],
     "affected_regions": [
@@ -3393,7 +3977,7 @@
     "confidence": "High",
     "fault_description": "Congo Canyon, off DRC coast",
     "affected_countries": [
-      "DRC",
+      "DR Congo",
       "South Africa"
     ],
     "affected_regions": [
@@ -3420,7 +4004,7 @@
     "event_type": "Cut",
     "cause": "Shunt fault",
     "severity": "Major",
-    "status": "Repaired",
+    "status": "Resolved",
     "confidence": "High",
     "fault_description": "125km off Vung Tau, Vietnam, on HCM-HK section",
     "affected_countries": [
@@ -3453,7 +4037,7 @@
     "event_type": "Cut",
     "cause": null,
     "severity": "Major",
-    "status": "Repaired",
+    "status": "Resolved",
     "confidence": "High",
     "fault_description": "132km from Danang, Vietnam",
     "affected_countries": [
@@ -3481,7 +4065,7 @@
     "event_type": "Cut",
     "cause": null,
     "severity": "Major",
-    "status": "Repaired",
+    "status": "Resolved",
     "confidence": "High",
     "fault_description": "Off Hong Kong, China",
     "affected_countries": [
@@ -3505,7 +4089,7 @@
     "event_type": "Cut",
     "cause": "Ship anchor (suspected)",
     "severity": "Critical",
-    "status": "Repaired",
+    "status": "Resolved",
     "confidence": "High",
     "fault_description": "Two breaks on international cable, two breaks on domestic cable",
     "affected_countries": [
@@ -3593,7 +4177,7 @@
     "event_type": "Cut",
     "cause": null,
     "severity": "Major",
-    "status": "Repaired",
+    "status": "Resolved",
     "confidence": "High",
     "fault_description": "Off Nouakchott, Mauritania",
     "affected_countries": [
@@ -3625,7 +4209,7 @@
     "event_type": "Cut",
     "cause": null,
     "severity": "Major",
-    "status": "Repaired",
+    "status": "Resolved",
     "confidence": "High",
     "fault_description": "5.8 km off Tuticorin, India",
     "affected_countries": [
@@ -3685,7 +4269,7 @@
     "event_type": "Cut",
     "cause": null,
     "severity": "Major",
-    "status": "Repaired",
+    "status": "Resolved",
     "confidence": "High",
     "fault_description": "Off Melkbosstrand, South Africa",
     "affected_countries": [
@@ -3708,7 +4292,7 @@
     "event_type": "Cut",
     "cause": "Ship/anchor",
     "severity": "Major",
-    "status": "Repaired",
+    "status": "Resolved",
     "confidence": "High",
     "fault_description": "Near Mombasa, Kenya",
     "affected_countries": [
@@ -3733,7 +4317,7 @@
     "event_type": "Cut",
     "cause": "Ship/anchor",
     "severity": "Major",
-    "status": "Repaired",
+    "status": "Resolved",
     "confidence": "High",
     "fault_description": "Off Point-Noire, Congo, Rep.",
     "affected_countries": [
@@ -3782,7 +4366,7 @@
     "event_type": "Cut",
     "cause": null,
     "severity": "Major",
-    "status": "Repaired",
+    "status": "Resolved",
     "confidence": "High",
     "fault_description": "In UK territorial waters",
     "affected_countries": [
