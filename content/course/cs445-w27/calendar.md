@@ -43,24 +43,6 @@ This schedule may change slightly as the quarter proceeds. When a meeting has tw
 - **Reviews (assigned reviewers):** due on HotCRP 11:59 PM two days before the paper is discussed (Sunday for Tuesday papers, Tuesday for Thursday papers).
 - **Presenter slides:** posted to Canvas by 9 AM on the day of class.
 
-### Deadlines and events
-
-- **Thu 1/7:** HotCRP preferences
-- **Mon 1/11:** Review/presentation assignments posted
-- **Fri 1/22:** Teams formed, paper chosen
-- **Sun 1/31:** Warm-up report + slide
-- **Tue 2/2:** Warm-up discussion; student presentations begin
-- **Wed 2/3:** Reproducibility proposal
-- **Wed 2/10:** Midterm slides
-- **Thu 2/11:** Midterm project presentations
-- **Week of 2/22:** Check-in with staff
-- **Fri 3/5:** Team status update
-- **Sun 3/7:** Reviews final
-- **Mon 3/8 – Wed 3/10:** Online PC discussion
-- **Thu 3/11:** WINE 2027 PC meeting
-- **3/15 – 3/20:** Final project presentations (date TBD)
-- **Fri 3/19:** Final report
-
 ---
 
 {{< week n="1" >}}
