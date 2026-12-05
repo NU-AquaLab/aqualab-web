@@ -91,7 +91,7 @@ If everyone works hard and earns ≥ 90, everyone gets an A.
 
 Total scores (0–100) are determined roughly as:
 
-- Paper discussion participation (and questions): **10%**  
+- Attendance, paper discussion, and pre-class questions: **10%**  
 - Paper reviews: **20%**  
 - PC meeting participation: **5%**  
 - Paper presentation: **20%**  

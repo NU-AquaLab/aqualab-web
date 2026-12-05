@@ -36,7 +36,7 @@ These are graded for comprehension — short but thoughtful answers are enough.
 - S. Keshav, [*How to Read a Paper*](https://dl.acm.org/doi/10.1145/1273445.1273458), CCR 2007  
 - M. Hanson & D. McNamee, [*Efficient Reading of Papers in Science and Technology*](https://www.cs.columbia.edu/~hgs/netbib/efficientReading.pdf)  
 
-Due 11:59 PM the night before class. Worth 10% together with discussion participation.
+Due 11:59 PM the night before class. Worth 10% together with attendance and discussion participation.
 
 ---
 
@@ -95,6 +95,8 @@ Presentation: 20%.
 ---
 
 ## Participation Expectations
+
+Attendance is taken every class with Roll Call in Canvas; you get two no-questions-asked misses (see [Syllabus → Attendance](../#attendance)).
 
 You’re expected to:
 

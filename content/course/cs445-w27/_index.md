@@ -72,13 +72,19 @@ The first half of the quarter is lecture-based, introducing foundational concept
 
 ---
 
+## Attendance
+
+Attendance is taken in every class meeting using **Roll Call** in Canvas. You get **two no-questions-asked misses** for the quarter; you don't need to tell us why. Beyond those, missed classes count against the attendance part of your grade. Attendance is a small part of the 10% for attendance, discussion, and pre-class questions (see [Grading](#grading)).
+
+---
+
 ## Grading {#grading}
 
 Grades are **criterion-referenced**: you are measured against fixed performance levels, not against the rest of the class. On a 100-point scale, 93 and above is an A, 90–92 an A-, 80–89 a B range, 70–79 a C range, and so on. If everyone does excellent work, everyone gets an A.
 
 Final scores are weighted roughly as follows:
 
-- Paper discussion and pre-class questions: **10%**
+- Attendance, paper discussion, and pre-class questions: **10%**
 - Paper reviews (WINE 2027): **20%**
 - PC meeting participation: **5%**
 - Paper presentation: **20%**
