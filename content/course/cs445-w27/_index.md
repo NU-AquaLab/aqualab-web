@@ -68,7 +68,7 @@ If you have taken similar courses elsewhere, or have not taken any of these but 
 
 ## Course Structure
 
-Weeks 1–4 are lecture-based. From week 5, classes center on student paper presentations and discussion. Throughout the quarter, the class runs **WINE 2027**, a mini-conference where you serve as the program committee. You'll also complete an individual **warm-up project** and a team **reproducibility project**.
+The first half of the quarter is lecture-based, introducing foundational concepts and methods. The second half centers on student paper presentations and discussion. Throughout the quarter, the class runs **WINE 2027**, a mini-conference where you serve as the program committee. You'll also complete an individual **warm-up project** and a team **reproducibility project**.
 
 ---
 

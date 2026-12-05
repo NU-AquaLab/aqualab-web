@@ -9,11 +9,11 @@ summary: "Course overview, goals, and grading."
 
 How would you …
 
-- Evaluate the effectiveness of a new feature in your startup’s app?  
-- Understand the tense dynamics between content providers and ISPs?  
-- Analyze the impact of COVID-19 on Internet infrastructure?  
-- Assess what drives Internet users’ quality of experience?  
-- Distinguish between large-scale failures and deliberate Internet shutdowns?
+- Tell whether a new feature in your startup actually changed user experience, not just your metrics dashboard?
+- Use AI to punch through the Internet’s default opacity, and infer what’s happening inside systems you can’t see or control?
+- Make sense of performance in LEO satellite networks, where “the Internet” is literally in orbit?
+- Compare cloud-gaming platforms under real conditions, where milliseconds matter?
+- Treat the Internet itself as a sensor, revealing political events, censorship, or weather-driven disruption in real time?
 
 These seemingly diverse questions share a common thread: the need for experimentation at Internet scale.
 
@@ -46,8 +46,8 @@ This hybrid introduction and seminar structure offers both foundational insights
 
 The course is structured into two main parts:
 
-1. A four-week introduction to foundational concepts and methods.  
-2. A series of in-depth paper discussions and project work.
+1. A first half of the quarter that is lecture-based, introducing foundational concepts and methods.  
+2. A second half centered on student paper presentations and discussion.
 
 The project component includes:
 
