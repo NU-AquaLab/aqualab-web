@@ -108,8 +108,6 @@ V. Bajpai and J. Schönwälder, IEEE Communications Surveys & Tutorials 2015 *(s
 [Rooting Out Incorrect RIPE Atlas Probe Geolocations,](https://dl.acm.org/doi/10.1145/3777912.3839804)
 K. Izhikevich, B. Du, S. Rao, M. Tran, A. Ukani, R. Bellis, L. Izhikevich — IMC 2026
 
-*Alt:* [Censys: A Map of Internet Hosts and Services,](https://dl.acm.org/doi/10.1145/3718958.3754344) Z. Durumeric et al., SIGCOMM 2025
-
 **Discussion.** Who supplies a probe's location, and how could you check it? The slides also cover Censys as a contrasting platform model, where researchers query results of Internet-wide scans.
 
 *Presenter: Fabián.*

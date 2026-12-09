@@ -28,7 +28,7 @@ course_tabs:
 ##  Quick Links
 
   - **WINE (We do INternet Experimentation) 2027** — [HotCRP](https://northwestern-ise27.hotcrp.com/)
-  - **Canvas for ISE** — `TODO(fabian): Canvas URL`
+  - **Canvas for ISE** — [Canvas](https://canvas.northwestern.edu/courses/265537)
 
 ---
 
@@ -49,7 +49,8 @@ This course satisfies the Systems requirement and the project requirement.
   - Phone: +1 847 491-2745
   - Email: `fabianb@cs. ...`
 
-- **TA:** TBD `TODO(fabian): TA name/email`
+- **TA:** Daniel Hyunseok Jang
+  - Email: `daniel.jang@u. ...`
 
 ### Meeting Time & Location
 
