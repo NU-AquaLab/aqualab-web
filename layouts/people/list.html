@@ -79,7 +79,8 @@
                     <h5 class="people-name">
                       <a href="{{ .RelPermalink }}">{{ .Title }}</a>
                     </h5>
-                    {{ with .Params.role }}
+                    {{/* alumni_role: title shown in alumni sections for people who are also current members */}}
+                    {{ with (.Params.alumni_role | default .Params.role) }}
                       <p class="people-role">{{ . }}</p>
                     {{ end }}
                   </div>

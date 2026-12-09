@@ -1,8 +1,10 @@
 ---
 title: "Rashna Kumar"
-role: "PhD (2026)"
+role: "Postdoctoral Fellow"
+alumni_role: "PhD (2026)"
 
 user_groups:
+  - "Lab Member"
   - "PhD Alumni"
 
 organizations:
@@ -22,5 +24,5 @@ social:
 
 draft: false
 ---
-Thesis: Consolidation and Consequence in Web Delivery Infrastructure.
+PhD, Northwestern University (2026). Thesis: Consolidation and Consequence in Web Delivery Infrastructure.
 
