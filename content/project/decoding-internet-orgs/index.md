@@ -81,6 +81,7 @@ In our IMC 2025 paper ***Learning AS-to-Organization Mappings with Borges,*** wi
 ## Related Links
 
 - [Borges on GitHub](https://github.com/NU-AquaLab/borges)
+- ISOC Pulse: [Mapping Who Really Runs the Internet: Introducing "Borges"](https://pulse.internetsociety.org/en/blog/mapping-who-really-runs-the-internet-introducing-borges/) (Nov 2025)
 - [AquaLab Research Group](https://aqualab.cs.northwestern.edu/)
 
 </div>

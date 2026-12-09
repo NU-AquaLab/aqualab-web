@@ -10,6 +10,9 @@ abstract: ""
 url_pdf: "KThiagarajan-CoNEXT25.pdf"
 featured: false
 nugget: "Network operators embed geographic clues in device names, but in formats only humans were meant to read — we show LLMs can decode them at scale."
+links:
+  - name: Blog post (ISOC Pulse)
+    url: "https://pulse.internetsociety.org/en/blog/the-aleph-revealing-the-internets-hidden-geography-from-the-dns/"
 ---
 {{< spoiler text="Abstract" >}}
 

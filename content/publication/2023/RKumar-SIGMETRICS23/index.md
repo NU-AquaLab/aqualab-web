@@ -11,6 +11,9 @@ publication: "SIGMETRICS '23"
 abstract: ""
 url_pdf: "RKumar-SIGMETRICS23.pdf"
 featured: false
+links:
+  - name: News coverage (Northwestern Engineering)
+    url: "https://mccormick.northwestern.edu/computer-science/news-events/news/articles/2023/analyzing-internet-consolidation-trends.html"
 ---
 
 {{< spoiler text="Abstract" >}}

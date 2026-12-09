@@ -15,6 +15,9 @@ abstract: ""
 url_pdf: "RKumar-IMC24.pdf"
 featured: false
 nugget: "Governments worldwide depend on commercial clouds to serve their citizens — we map these hidden dependencies across 61 countries and find stark sovereignty trade-offs."
+links:
+  - name: Blog post (ISOC Pulse)
+    url: "https://pulse.internetsociety.org/en/blog/2024/12/who-hosts-the-government-exploring-the-infrastructure-of-digital-public-services/"
 ---
 
 {{< spoiler text="Abstract" >}}

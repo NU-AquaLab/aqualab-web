@@ -14,6 +14,9 @@ url_pdf: "CSelmo-IMC25.pdf"
 
 featured: false
 nugget: "The Internet's corporate structure is hidden in scattered records — we taught AI to piece it together, uncovering 192 million users no existing map accounted for."
+links:
+  - name: Blog post (ISOC Pulse)
+    url: "https://pulse.internetsociety.org/en/blog/mapping-who-really-runs-the-internet-introducing-borges/"
 ---
 
 {{< spoiler text="Abstract" >}}

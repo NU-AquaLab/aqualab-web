@@ -11,6 +11,9 @@ abstract: ""
 url_pdf: "RKumar-NINeS26.pdf"
 featured: false
 nugget: "Most CDNs rely on DNS resolvers to determine which replica delivers content, making replica selection increasingly opaque and quietly concentrating control in a small number of resolvers, with consequences for latency, resilience, and sovereignty."
+links:
+  - name: Blog post (ISOC Pulse)
+    url: "https://pulse.internetsociety.org/en/blog/who-is-steering-internet-traffic-understanding-opacity-in-cdn-replica-selection/"
 ---
 
 {{< spoiler text="Abstract" >}}

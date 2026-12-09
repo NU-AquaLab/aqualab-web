@@ -78,6 +78,7 @@ In our CoNEXT 2025 paper ***The Aleph: Decoding Geographic Information from DNS 
 
 - [The Aleph Project Page](https://thealeph.ai/)
 - [News: Aleph at CoNEXT'25](https://aqualab.cs.northwestern.edu/news/2025/aleph-conext25/)
+- ISOC Pulse: [The Aleph: Revealing the Internet's Hidden Geography from the DNS](https://pulse.internetsociety.org/en/blog/the-aleph-revealing-the-internets-hidden-geography-from-the-dns/) (Nov 2025)
 - [AquaLab Research Group](https://aqualab.cs.northwestern.edu/)
 
 </div>

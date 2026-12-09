@@ -12,6 +12,9 @@ abstract: ""
 url_pdf: "ECarisimo-SIGCOMM24.pdf"
 featured: false
 nugget: "A decade of political crisis left Venezuela's Internet frozen in time — bandwidth stagnant, infrastructure shrinking, and latency far above its neighbors."
+links:
+  - name: Blog post (ISOC Pulse)
+    url: "https://pulse.internetsociety.org/en/blog/the-story-of-venezuelas-deteriorating-internet-infrastructure/"
 ---
 
 {{< spoiler text="Abstract" >}}
