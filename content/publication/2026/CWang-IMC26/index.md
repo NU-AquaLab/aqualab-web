@@ -1,5 +1,5 @@
 ---
-title: "Calypso's Voyage: Chartin Traceroute Paths Through Submarine Cables"
+title: "Calypso's Voyage: Charting Traceroute Paths Through Submarine Cables"
 authors:
   - Caleb J. Wang
   - Ying Zhang
@@ -12,6 +12,9 @@ date: 2026-02-01
 publication: "IMC '26"
 abstract: ""
 url_pdf: "CWang-IMC26.pdf"
+links:
+  - name: Blog post (ISOC Pulse)
+    url: "https://pulse.internetsociety.org/en/blog/2026/12/calypsos-voyage-charting-traceroute-paths-through-submarine-cables/"
 featured: false
 nugget: "You can't protect critical infrastructure you can't see — we map Internet traffic onto the submarine cables it actually traverses."
 ---
