@@ -1,5 +1,61 @@
 [
   {
+    "cable_name": "Norte Conectado (Infovia 01)",
+    "event_start": "2026-12-09",
+    "event_type": "Cut",
+    "cause": null,
+    "severity": "Minor",
+    "status": "Reported",
+    "confidence": "Low",
+    "fault_description": "Section between Itacoatiara and Urucurituba, Amazonas, reported by provider Click IP; Itacoatiara left on a single terrestrial route",
+    "affected_countries": [
+      "Brazil"
+    ],
+    "affected_regions": [
+      "Latin America"
+    ],
+    "sources": [
+      {
+        "url": "https://telesintese.com.br/rompido-ha-10-dias-trecho-da-infovia-02-deve-ser-restabelecido-ate-o-fim-de-semana/",
+        "title": "Rompido há 10 dias, trecho da Infovia 02 deve ser restabelecido até o fim de semana",
+        "source_name": "Telesintese",
+        "language": "pt"
+      }
+    ]
+  },
+  {
+    "cable_name": "Norte Conectado (Infovia 02)",
+    "event_start": "2026-11-29",
+    "event_type": "Cut",
+    "cause": "Vessel impact during low river level",
+    "severity": "Major",
+    "status": "Resolved",
+    "confidence": "High",
+    "fault_description": "Subfluvial section between Uarini and Fonte Boa, Amazonas; dedicated links from Manaus lost in nine municipalities (Fonte Boa to Tabatinga)",
+    "affected_countries": [
+      "Brazil"
+    ],
+    "affected_regions": [
+      "Latin America"
+    ],
+    "sources": [
+      {
+        "url": "https://telesintese.com.br/rompido-ha-10-dias-trecho-da-infovia-02-deve-ser-restabelecido-ate-o-fim-de-semana/",
+        "title": "Rompido há 10 dias, trecho da Infovia 02 deve ser restabelecido até o fim de semana",
+        "source_name": "Telesintese",
+        "language": "pt"
+      },
+      {
+        "url": "https://telesintese.com.br/eaf-restabelece-trafego-da-infovia-02-no-amazonas/",
+        "title": "EAF restabelece tráfego da Infovia 02 no Amazonas",
+        "source_name": "Telesintese",
+        "language": "pt"
+      }
+    ],
+    "event_end": "2026-12-13",
+    "repair_duration_days": 14
+  },
+  {
     "cable_name": "SeaMeWe-5",
     "event_start": "2026-11-18",
     "event_type": "Cut",
