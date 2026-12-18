@@ -13,7 +13,7 @@ tags:
 categories:
   - Research
 date: "2025-12-01T00:00:00Z"
-lastmod: "2026-04-13T00:00:00Z"
+lastmod: "2026-12-17T00:00:00Z"
 
 url_project: ""
 url_news: ""
@@ -74,6 +74,7 @@ When Sentinel detects a new cable failure event meeting a configurable confidenc
 
 - **Extraction accuracy** — LLM-based extraction from noisy, multilingual news sources requires careful prompt engineering and ground-truth validation against validated historical databases (e.g., from TeleGeography)
 - **Source coverage** — Expanding beyond English, French, Portuguese, and Spanish to cover Vietnamese, Arabic, and other languages relevant to cable-connected regions
+- **Unreported faults** — Most of the estimated 100–200 faults each year are repaired without public reporting, so a news-based record captures only a fraction of them; navigational warnings for repair operations, cable-ship movements, and measurement signals are candidate sources for the rest
 - **Timeliness** — Reducing the gap between a failure occurring and Sentinel detecting it, particularly for regions with sparse press coverage
 - **False positive suppression** — Distinguishing actual cable faults from planned maintenance, political commentary about cables, and speculation
 
