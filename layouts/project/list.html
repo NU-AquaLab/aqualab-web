@@ -8,7 +8,8 @@
 
   A project may also declare `parent: <slug>`, meaning it is part of a larger
   effort rather than a peer of it. Such pages keep their own URL but are left
-  out of this index, since the parent's page links to them.
+  out of the main list and shown as links beneath their parent's card instead
+  (partials/project_children.html).
 
   Cards are rendered with the theme's own view partial, so this override changes
   the grouping and nothing about how an individual project looks. Grouping also
@@ -38,6 +39,7 @@
     <h2 class="mt-4 mb-3">Current projects</h2>
     {{ range $index, $item := . }}
       {{ partial "functions/render_view" (dict "page" $ "item" $item "view" "compact" "index" $index) }}
+      {{ partial "project_children.html" $item }}
     {{ end }}
   {{ end }}
 
@@ -50,6 +52,7 @@
     </div>
     {{ range $index, $item := . }}
       {{ partial "functions/render_view" (dict "page" $ "item" $item "view" "compact" "index" $index) }}
+      {{ partial "project_children.html" $item }}
     {{ end }}
   {{ end }}
 </div>
