@@ -1,7 +1,7 @@
 ---
-title: "Fabián Bustamante gives the NetNeg '26 keynote"
+title: "Fabián gives the NetNeg '26 keynote"
 date: 2026-08-17
-summary: "Fabián E. Bustamante delivered the keynote, \"False, Unknown, and the Scientific Value of Not Knowing,\" at the First SIGCOMM Workshop on Negative Results in Network Measurements (NetNeg '26)."
+summary: "Fabián delivered the keynote, \"False, Unknown, and the Scientific Value of Not Knowing,\" at the First SIGCOMM Workshop on Negative Results in Network Measurements (NetNeg '26)."
 tags: ["news", "talk", "keynote", "SIGCOMM"]
 type: post
 draft: false
