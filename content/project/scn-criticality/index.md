@@ -147,14 +147,14 @@ If anything, each new system (including Calypso) mostly clarifies **better quest
 
 ## People
 
-**PIs**
+**PI**
 
 - [Fabián E. Bustamante]({{< relref "authors/fabian-e-bustamante" >}}) (Northwestern University)
-- [Paul Barford](https://pages.cs.wisc.edu/~pb/) (University of Wisconsin, Madison)
 
 **Collaborators**
 
 - [Ram Durairajan](https://ix.cs.uoregon.edu/~ram/) (University of Oregon)
+- [Paul Barford](https://pages.cs.wisc.edu/~pb/) (University of Wisconsin, Madison)
 - [Zachary S. Bischof](https://www.zbischof.com/)
 - [Romain Fontugne](https://www.iijlab.net/en/members/romain.html)
 - [Esteban Carisimo]({{< relref "authors/esteban-carisimo" >}})
